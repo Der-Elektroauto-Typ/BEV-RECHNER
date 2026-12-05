@@ -1,6 +1,12 @@
-# BEV-Rechner v1.2.5
+# BEV-Rechner v1.2.6
 
 Ein browserbasierter Rechner zum Kostenvergleich zwischen Elektroauto und Verbrenner mit Zusatzrechnern für Strecke, Laden und Stau.
+
+## Änderungen in v1.2.6
+
+- Streckenrechner: Verbrauchte Startladung und an der Ladesäule bezahlten Strom getrennt ausweisen. Der Startstrompreis ist einstellbar (voreingestellt: 0,26 €/kWh).
+- Streckensumme und Kosten pro 100 km nutzen dieselbe Berechnungsbasis; anteilige Abo-Gebühren bleiben separat sichtbar und zählen nicht als Zahlung an der Ladesäule.
+- Ladestopps werden aus der tatsächlich nachzuladenden Energiemenge inklusive gewünschter Zielreserve geschätzt. Hinweise und Versionsanzeigen inklusive JPG-Export aktualisiert.
 
 ## Änderungen in v1.2.5
 

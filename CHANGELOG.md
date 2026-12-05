@@ -1,5 +1,11 @@
 # Änderungen
 
+## v1.2.6 · 05.12.2026
+
+- Streckenrechner: Verbrauchte Startladung und an der Ladesäule bezahlten Strom getrennt ausweisen. Der Startstrompreis ist einstellbar (voreingestellt: 0,26 €/kWh).
+- Streckensumme und Kosten pro 100 km nutzen dieselbe Berechnungsbasis; anteilige Abo-Gebühren bleiben separat sichtbar und zählen nicht als Zahlung an der Ladesäule.
+- Ladestopps werden aus der tatsächlich nachzuladenden Energiemenge inklusive gewünschter Zielreserve geschätzt. Hinweise und Versionsanzeigen inklusive JPG-Export aktualisiert.
+
 ## v1.2.5 · 25.11.2026
 
 - Hauptrechner: 39-Cent-Tarif zzgl. 12 €/Monat (144 €/Jahr), 49-Cent-Tarif zzgl. 6 €/Monat (72 €/Jahr).
