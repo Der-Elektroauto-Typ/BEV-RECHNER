@@ -1,6 +1,11 @@
-# BEV-Rechner v1.2.6
+# BEV-Rechner v1.2.7
 
 Ein browserbasierter Rechner zum Kostenvergleich zwischen Elektroauto und Verbrenner mit Zusatzrechnern für Strecke, Laden und Stau.
+
+## Änderungen in v1.2.7
+
+- Feedback-Adresse auf `derelektroautotyp@gmx.de` geändert.
+- [Global Drive Clock](https://der-elektroauto-typ.github.io/global-drive-clock/) im Fußbereich verlinkt. Berechnungen unverändert.
 
 ## Änderungen in v1.2.6
 

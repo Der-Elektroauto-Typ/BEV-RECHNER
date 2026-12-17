@@ -1,5 +1,10 @@
 # Änderungen
 
+## v1.2.7 · 17.12.2026
+
+- Feedback-Adresse auf `derelektroautotyp@gmx.de` geändert.
+- [Global Drive Clock](https://der-elektroauto-typ.github.io/global-drive-clock/) im Fußbereich verlinkt. Berechnungen unverändert.
+
 ## v1.2.6 · 05.12.2026
 
 - Streckenrechner: Verbrauchte Startladung und an der Ladesäule bezahlten Strom getrennt ausweisen. Der Startstrompreis ist einstellbar (voreingestellt: 0,26 €/kWh).
