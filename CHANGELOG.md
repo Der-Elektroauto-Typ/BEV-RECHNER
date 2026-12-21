@@ -1,5 +1,9 @@
 # Änderungen
 
+## v1.3.7 · 21.12.2026
+
+- „Äpfel mit Birnen!“ blendet sich erst 2,5 Sekunden nach der letzten Kaufpreiseingabe ein. Während der Eingabe bleibt der Hinweis verborgen. Berechnung, Warnschwellen und der Stempel beim aktiven JPG-Export bleiben unverändert.
+
 ## v1.3.6 · 21.12.2026
 
 - Kaufpreisfelder bleiben leer und zeigen nur Neuwagen-Beispielpreise als Platzhalter: 32.000 € (Verbrenner), 36.000 € (Elektroauto). Die Platzhalter fließen nicht in die Rechnung ein.
