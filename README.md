@@ -1,6 +1,14 @@
-# BEV-Rechner v1.3.4
+# BEV-Rechner v1.3.6
 
 Ein browserbasierter Rechner zum Kostenvergleich zwischen Elektroauto und Verbrenner mit Zusatzrechnern für Strecke, Laden und Stau.
+
+## Änderungen in v1.3.6
+
+- Kaufpreisfelder bleiben leer und zeigen nur Neuwagen-Beispielpreise als Platzhalter: 32.000 € (Verbrenner), 36.000 € (Elektroauto). Die Platzhalter fließen nicht in die Rechnung ein.
+
+## Änderungen in v1.3.5
+
+- Neuwagen-Hinweis direkt unter dem Restwertregler farblich hervorgehoben. Die Übertragung der DAT-Listenpreisquoten auf den eingetragenen Neuwagen-Kaufpreis wird direkt erläutert. Rechenlogik und Startwerte unverändert.
 
 ## Änderungen in v1.3.4
 
