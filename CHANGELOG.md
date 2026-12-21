@@ -1,5 +1,9 @@
 # Änderungen
 
+## v1.3.8 · 21.12.2026
+
+- „Äpfel mit Birnen!“ und der JPG-Stempel gelten ab einem exakten Abstand von mindestens 16 % bezogen auf den günstigeren Kaufpreis und mindestens 3.000 € absolut. Auf dem Bildschirm weiterhin erst 2,5 Sekunden nach der letzten Eingabe.
+
 ## v1.3.7 · 21.12.2026
 
 - „Äpfel mit Birnen!“ blendet sich erst 2,5 Sekunden nach der letzten Kaufpreiseingabe ein. Während der Eingabe bleibt der Hinweis verborgen. Berechnung, Warnschwellen und der Stempel beim aktiven JPG-Export bleiben unverändert.

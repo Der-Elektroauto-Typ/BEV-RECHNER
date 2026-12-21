@@ -1,6 +1,10 @@
-# BEV-Rechner v1.3.7
+# BEV-Rechner v1.3.8
 
 Ein browserbasierter Rechner zum Kostenvergleich zwischen Elektroauto und Verbrenner mit Zusatzrechnern für Strecke, Laden und Stau.
+
+## Änderungen in v1.3.8
+
+- „Äpfel mit Birnen!“ und der JPG-Stempel gelten ab einem exakten Abstand von mindestens 16 % bezogen auf den günstigeren Kaufpreis und mindestens 3.000 € absolut. Auf dem Bildschirm weiterhin erst 2,5 Sekunden nach der letzten Eingabe.
 
 ## Änderungen in v1.3.7
 
