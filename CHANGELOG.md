@@ -1,5 +1,27 @@
 # Änderungen
 
+## v1.3.0 · 21.12.2026
+
+- Startet bei jedem Laden im Dark Mode; Light Mode bleibt für die aktuelle Ansicht wählbar.
+- Versionsnummer auf der Seite und im JPG aktualisiert; Berechnungen unverändert.
+
+## v1.2.10 · 21.12.2026
+
+- Vergleichshinweis und JPG-Stempel erscheinen bei mindestens 15 % Abstand relativ zum günstigeren Preis und mindestens 3.000 € absolutem Abstand.
+- Beide Ausgaben nennen die Differenz in Euro und Prozent. Kostenberechnung unverändert.
+
+## v1.2.9 · 21.12.2026
+
+- Auffälliger optionaler Hinweis bei deutlich unterschiedlichen Kaufpreisen (Faktor ≥ 2 und Abstand ≥ 15.000 €); Kostenrechnungen unverändert.
+- Aktiver Hinweis wird als Warnstempel im JPG ausgegeben und bleibt beim Browserdruck sichtbar.
+- Berechnungsbasis, Geltungsbereich und Grenzen des Hinweises unter „Weitere Infos“ dokumentiert.
+
+## v1.2.8 · 21.12.2026
+
+- Optionaler Vergleich mit Kaufpreis und Restwertspanne für 3, 5 und 10 Jahre.
+- Betriebskosten, Wertverlust, Gesamtsumme, Cent je Kilometer und Kippschwelle separat ablesbar.
+- Eingabebeispiel und Methodik mit Quellenhinweisen; bestehende Berechnung und JPG bleiben Betriebskostenvergleiche.
+
 ## v1.2.7 · 17.12.2026
 
 - Feedback-Adresse auf `derelektroautotyp@gmx.de` geändert.

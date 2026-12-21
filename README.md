@@ -1,6 +1,28 @@
-# BEV-Rechner v1.2.7
+# BEV-Rechner v1.3.0
 
 Ein browserbasierter Rechner zum Kostenvergleich zwischen Elektroauto und Verbrenner mit Zusatzrechnern für Strecke, Laden und Stau.
+
+## Änderungen in v1.3.0
+
+- Der Rechner startet bei jedem Laden im Dark Mode. Über den vorhandenen Schalter kann für die aktuelle Ansicht auf Light Mode gewechselt werden.
+- Versionsangabe auf der Seite und im JPG aktualisiert. Kostenberechnungen und Vergleichshinweis unverändert.
+
+## Änderungen in v1.2.10
+
+- Der Hinweis „Äpfel mit Birnen!“ erscheint ab mindestens 15 % Abstand, gerechnet vom günstigeren der beiden Kaufpreise, **und** mindestens 3.000 € absolutem Abstand. Die Faustregel gilt für beide Antriebsrichtungen und verändert keine Kostenberechnung.
+- Anzeige und JPG-Stempel nennen den Abstand in Euro und Prozent. Bei 40.000 € zu 44.000 € erscheint kein Hinweis (10 %).
+
+## Änderungen in v1.2.9
+
+- Auffälliger Hinweis „Äpfel mit Birnen!“ im optionalen Kaufpreisvergleich: bei zwei positiven Preisen ab doppeltem Kaufpreis und mindestens 15.000 € Abstand.
+- Das eigene Szenario bleibt gültig. Für einen Antriebsvergleich empfiehlt der Hinweis ähnliche Fahrzeuge. Redaktionelle Faustregel, keine Änderung der Berechnung. Der Warnstempel erscheint bei aktivem Hinweis auch auf dem JPG und im Browserdruck; das JPG bleibt ein Betriebskostenvergleich.
+
+## Änderungen in v1.2.8
+
+- Optionaler, standardmäßig ausgeschalteter Vergleich „Kaufpreis & Restwert einrechnen“. Beide Kaufpreise sowie Verkaufserlös oder Spanne für 3, 5 und 10 Jahre sind frei eingebbar, auch für Gebrauchtwagen. Leere Felder sind unbekannt; 0 € ist zulässig.
+- Eigentumskosten = Kaufpreis − erwarteter Verkaufserlös + laufende Kosten. Angezeigt werden Wertverlust, Gesamtkosten, Kosten je Kilometer, Kostenunterschied und die Kippschwelle beim Wiederverkauf.
+- Ein ausdrücklich fiktives Rechenbeispiel (3.000 € / 38.000 €) ist direkt einsetzbar; keine automatische Marktwertprognose. Eingabe- und Berechnungsdetails mit DAT-/ADAC-Links unter „Weitere Infos“.
+- Die bisherige Betriebskostenrechnung, Zusatzrechner und der Inhalt des JPGs bleiben unverändert. Das JPG enthält nur die Betriebskosten, auch bei aktiviertem Zusatzvergleich.
 
 ## Änderungen in v1.2.7
 
