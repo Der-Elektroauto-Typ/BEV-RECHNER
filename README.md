@@ -1,6 +1,10 @@
-# BEV-Rechner v1.3.3
+# BEV-Rechner v1.3.4
 
 Ein browserbasierter Rechner zum Kostenvergleich zwischen Elektroauto und Verbrenner mit Zusatzrechnern für Strecke, Laden und Stau.
+
+## Änderungen in v1.3.4
+
+- Editierbare Startwerte für den optionalen Kaufpreisvergleich: 12.000 € (Verbrenner) und 14.999 € (Elektroauto).
 
 ## Änderungen in v1.3.3
 

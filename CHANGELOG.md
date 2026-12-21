@@ -1,5 +1,9 @@
 # Änderungen
 
+## v1.3.4 · 21.12.2026
+
+- Editierbare Startwerte für den optionalen Kaufpreisvergleich: 12.000 € (Verbrenner) und 14.999 € (Elektroauto).
+
 ## v1.3.3 · 21.12.2026
 
 - Kaufpreise erhalten beim Tippen Tausenderpunkte. Ergebnisbeträge im Restwertvergleich werden auf volle Euro aufgerundet. Restwert, Quote, Betrieb und Kosten in €/km stehen getrennt; die Rechengenauigkeit bleibt unverändert.
