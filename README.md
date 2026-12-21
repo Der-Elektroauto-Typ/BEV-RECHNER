@@ -1,6 +1,10 @@
-# BEV-Rechner v1.3.2
+# BEV-Rechner v1.3.3
 
 Ein browserbasierter Rechner zum Kostenvergleich zwischen Elektroauto und Verbrenner mit Zusatzrechnern für Strecke, Laden und Stau.
+
+## Änderungen in v1.3.3
+
+- Kaufpreise erhalten beim Tippen Tausenderpunkte. Ergebnisbeträge im Restwertvergleich werden auf volle Euro aufgerundet. Restwert, Quote, Betrieb und Kosten in €/km stehen getrennt; die Rechengenauigkeit bleibt unverändert.
 
 ## Änderungen in v1.3.2
 

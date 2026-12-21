@@ -1,5 +1,9 @@
 # Änderungen
 
+## v1.3.3 · 21.12.2026
+
+- Kaufpreise erhalten beim Tippen Tausenderpunkte. Ergebnisbeträge im Restwertvergleich werden auf volle Euro aufgerundet. Restwert, Quote, Betrieb und Kosten in €/km stehen getrennt; die Rechengenauigkeit bleibt unverändert.
+
 ## v1.3.2 · 21.12.2026
 
 - Restwertfelder und Rechenbeispiel durch einen fünfstufigen Regler ersetzt. Die alten Restwert-Infos wurden entfernt; Quellen und Modellannahmen stehen im Modul bzw. in der README.
