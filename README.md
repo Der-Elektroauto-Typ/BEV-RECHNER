@@ -1,6 +1,16 @@
-# BEV-Rechner v1.3.0
+# BEV-Rechner v1.3.2
 
 Ein browserbasierter Rechner zum Kostenvergleich zwischen Elektroauto und Verbrenner mit Zusatzrechnern für Strecke, Laden und Stau.
+
+## Änderungen in v1.3.2
+
+- Nur zwei Kaufpreise und ein fünfstufiger Restwertregler. Kein Rechenbeispiel, keine Eingabefelder für Einzelrestwerte. Dunkler Start, laufende Kosten, Vergleichshinweis und JPG-Stempel bleiben unverändert.
+- Gerechnet für vergleichbare Neuwagen. Die Mittelstellung orientiert sich am [DAT-Gebrauchtwagenmarkt im Oktober 2026](https://www.dat.de/news/der-gebrauchtwagenmarkt-im-oktober-2026/): Dreijährige mit 60.000 km erzielten zuletzt 57,9 % (Benzin), 56,7 % (Diesel) beziehungsweise 49,5 % (BEV) ihres früheren Listenpreises; Verbrenner-Basis ist das ungewichtete Mittel 57,3 %. Für das Szenario übertragen wir diese Quoten näherungsweise auf die eingetragenen Kaufpreise. Kein individueller Händlerankaufs- oder Privatverkaufswert.
+- Der Regler verschiebt die Dreijahresquote je Stufe um gegenläufig 2,5 Prozentpunkte (maximal 5 je Antrieb). Ab Jahr 3 werden jährlich 12 % vom jeweils verbleibenden Wert abgezogen. Diese Regel für 5 und 10 Jahre und die Reglerstufen sind Modellannahmen, keine von der DAT veröffentlichten Langzeitwerte. Keine Prognose oder belastbaren Klassensätze; nicht für ältere Gebrauchtwagen kalibriert. Kosten = Kaufpreis minus Restwert plus laufende Kosten. Finanzierung und Inflation sind nicht enthalten.
+
+## Änderungen in v1.3.1
+
+- Fiktives Rechenbeispiel: 32.000 € für den Verbrenner, 36.000 € für das Elektroauto. Für beide gelten dieselben beispielhaften Restwertanteile (50–65 % nach 3, 35–50 % nach 5 und 15–30 % nach 10 Jahren), keine Marktprognose. Alle Werte sind änderbar.
 
 ## Änderungen in v1.3.0
 
@@ -21,7 +31,7 @@ Ein browserbasierter Rechner zum Kostenvergleich zwischen Elektroauto und Verbre
 
 - Optionaler, standardmäßig ausgeschalteter Vergleich „Kaufpreis & Restwert einrechnen“. Beide Kaufpreise sowie Verkaufserlös oder Spanne für 3, 5 und 10 Jahre sind frei eingebbar, auch für Gebrauchtwagen. Leere Felder sind unbekannt; 0 € ist zulässig.
 - Eigentumskosten = Kaufpreis − erwarteter Verkaufserlös + laufende Kosten. Angezeigt werden Wertverlust, Gesamtkosten, Kosten je Kilometer, Kostenunterschied und die Kippschwelle beim Wiederverkauf.
-- Ein ausdrücklich fiktives Rechenbeispiel (3.000 € / 38.000 €) ist direkt einsetzbar; keine automatische Marktwertprognose. Eingabe- und Berechnungsdetails mit DAT-/ADAC-Links unter „Weitere Infos“.
+- Ein ausdrücklich fiktives Rechenbeispiel ist direkt einsetzbar; keine automatische Marktwertprognose. Eingabe- und Berechnungsdetails mit DAT-/ADAC-Links unter „Weitere Infos“.
 - Die bisherige Betriebskostenrechnung, Zusatzrechner und der Inhalt des JPGs bleiben unverändert. Das JPG enthält nur die Betriebskosten, auch bei aktiviertem Zusatzvergleich.
 
 ## Änderungen in v1.2.7

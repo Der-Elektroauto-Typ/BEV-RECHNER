@@ -1,5 +1,14 @@
 # Änderungen
 
+## v1.3.2 · 21.12.2026
+
+- Restwertfelder und Rechenbeispiel durch einen fünfstufigen Regler ersetzt. Die alten Restwert-Infos wurden entfernt; Quellen und Modellannahmen stehen im Modul bzw. in der README.
+
+## v1.3.1 · 21.12.2026
+
+- Rechenbeispiel auf 32.000 € (Verbrenner) und 36.000 € (Elektroauto) umgestellt, mit gleichen fiktiven Restwertanteilen pro Zeitraum.
+- Rechenlogik, Warnschwelle und dunkler Start unverändert.
+
 ## v1.3.0 · 21.12.2026
 
 - Startet bei jedem Laden im Dark Mode; Light Mode bleibt für die aktuelle Ansicht wählbar.
